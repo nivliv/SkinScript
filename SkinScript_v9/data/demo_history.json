@@ -1,0 +1,266 @@
+[
+  {
+    "date": "2026-01-17T15:03:02.929447",
+    "shi": 36,
+    "risk": "High Risk",
+    "metrics": {
+      "brightness": 95.3,
+      "redness": 38.2,
+      "texture": 33.3,
+      "acne": 31.9
+    },
+    "regions": {
+      "forehead": {
+        "score": 28,
+        "redness": 32.7,
+        "texture": 11.0
+      },
+      "left_cheek": {
+        "score": 30,
+        "redness": 21.6,
+        "texture": 25.2
+      },
+      "right_cheek": {
+        "score": 28,
+        "redness": 31.8,
+        "texture": 31.5
+      },
+      "chin": {
+        "score": 37,
+        "redness": 21.6,
+        "texture": 27.7
+      }
+    }
+  },
+  {
+    "date": "2026-01-24T15:03:02.929447",
+    "shi": 40,
+    "risk": "Medium Risk",
+    "metrics": {
+      "brightness": 110.6,
+      "redness": 34.3,
+      "texture": 32.5,
+      "acne": 25.2
+    },
+    "regions": {
+      "forehead": {
+        "score": 36,
+        "redness": 43.7,
+        "texture": 20.1
+      },
+      "left_cheek": {
+        "score": 34,
+        "redness": 26.4,
+        "texture": 20.8
+      },
+      "right_cheek": {
+        "score": 43,
+        "redness": 33.1,
+        "texture": 34.2
+      },
+      "chin": {
+        "score": 42,
+        "redness": 31.1,
+        "texture": 39.2
+      }
+    }
+  },
+  {
+    "date": "2026-01-31T15:03:02.929447",
+    "shi": 51,
+    "risk": "Medium Risk",
+    "metrics": {
+      "brightness": 111.8,
+      "redness": 32.3,
+      "texture": 31.8,
+      "acne": 27.1
+    },
+    "regions": {
+      "forehead": {
+        "score": 52,
+        "redness": 32.3,
+        "texture": 31.1
+      },
+      "left_cheek": {
+        "score": 44,
+        "redness": 34.8,
+        "texture": 33.2
+      },
+      "right_cheek": {
+        "score": 45,
+        "redness": 40.7,
+        "texture": 36.0
+      },
+      "chin": {
+        "score": 51,
+        "redness": 23.3,
+        "texture": 29.1
+      }
+    }
+  },
+  {
+    "date": "2026-02-07T15:03:02.929447",
+    "shi": 55,
+    "risk": "Medium Risk",
+    "metrics": {
+      "brightness": 120.6,
+      "redness": 29.8,
+      "texture": 30.0,
+      "acne": 22.6
+    },
+    "regions": {
+      "forehead": {
+        "score": 47,
+        "redness": 33.3,
+        "texture": 15.1
+      },
+      "left_cheek": {
+        "score": 54,
+        "redness": 19.9,
+        "texture": 21.4
+      },
+      "right_cheek": {
+        "score": 54,
+        "redness": 35.5,
+        "texture": 35.3
+      },
+      "chin": {
+        "score": 44,
+        "redness": 21.9,
+        "texture": 11.0
+      }
+    }
+  },
+  {
+    "date": "2026-02-14T15:03:02.929447",
+    "shi": 60,
+    "risk": "Medium Risk",
+    "metrics": {
+      "brightness": 131.0,
+      "redness": 24.5,
+      "texture": 29.5,
+      "acne": 18.5
+    },
+    "regions": {
+      "forehead": {
+        "score": 60,
+        "redness": 21.4,
+        "texture": 25.0
+      },
+      "left_cheek": {
+        "score": 66,
+        "redness": 19.3,
+        "texture": 14.2
+      },
+      "right_cheek": {
+        "score": 60,
+        "redness": 37.4,
+        "texture": 22.9
+      },
+      "chin": {
+        "score": 60,
+        "redness": 25.9,
+        "texture": 39.9
+      }
+    }
+  },
+  {
+    "date": "2026-02-21T15:03:02.929447",
+    "shi": 62,
+    "risk": "Medium Risk",
+    "metrics": {
+      "brightness": 140.1,
+      "redness": 21.7,
+      "texture": 22.3,
+      "acne": 11.9
+    },
+    "regions": {
+      "forehead": {
+        "score": 57,
+        "redness": 38.8,
+        "texture": 22.7
+      },
+      "left_cheek": {
+        "score": 56,
+        "redness": 26.5,
+        "texture": 27.9
+      },
+      "right_cheek": {
+        "score": 68,
+        "redness": 30.9,
+        "texture": 39.1
+      },
+      "chin": {
+        "score": 50,
+        "redness": 35.4,
+        "texture": 13.4
+      }
+    }
+  },
+  {
+    "date": "2026-02-28T15:03:02.929447",
+    "shi": 73,
+    "risk": "Low Risk",
+    "metrics": {
+      "brightness": 150.5,
+      "redness": 24.1,
+      "texture": 22.0,
+      "acne": 10.3
+    },
+    "regions": {
+      "forehead": {
+        "score": 68,
+        "redness": 28.6,
+        "texture": 38.6
+      },
+      "left_cheek": {
+        "score": 73,
+        "redness": 44.2,
+        "texture": 32.9
+      },
+      "right_cheek": {
+        "score": 81,
+        "redness": 42.4,
+        "texture": 36.1
+      },
+      "chin": {
+        "score": 70,
+        "redness": 40.3,
+        "texture": 25.2
+      }
+    }
+  },
+  {
+    "date": "2026-03-07T15:03:02.929447",
+    "shi": 73,
+    "risk": "Low Risk",
+    "metrics": {
+      "brightness": 152.5,
+      "redness": 21.1,
+      "texture": 21.2,
+      "acne": 11.2
+    },
+    "regions": {
+      "forehead": {
+        "score": 63,
+        "redness": 33.0,
+        "texture": 24.7
+      },
+      "left_cheek": {
+        "score": 68,
+        "redness": 42.9,
+        "texture": 36.4
+      },
+      "right_cheek": {
+        "score": 74,
+        "redness": 22.2,
+        "texture": 17.2
+      },
+      "chin": {
+        "score": 63,
+        "redness": 17.6,
+        "texture": 24.6
+      }
+    }
+  }
+]
